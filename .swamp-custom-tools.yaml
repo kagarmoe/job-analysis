@@ -1,0 +1,13 @@
+# Custom AI agent tools for swamp (oikos-93)
+# qwen-local: advisory Ollama qwen3.5:9b System-2 (registration only; no invocation, approval, or hosted grants)
+tools:
+  - name: muse
+    instructionsFile: AGENTS.md
+    instructionsMode: shared
+    skillsDir: ~/.agents/skills
+    skillReferenceStyle: name
+  - name: qwen-local
+    instructionsFile: AGENTS.md
+    instructionsMode: shared
+    skillsDir: ~/.agents/skills
+    skillReferenceStyle: name
