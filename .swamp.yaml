@@ -6,3 +6,23 @@ tools:
 gitignoreManaged: true
 upgradedAt: "2026-12-29T11:13:01.582Z"
 extensionInstallPolicy: trusted
+datastore:
+  type: filesystem
+  path: $HOME/swamp-data/job-analysis
+  directories:
+    - auto-definitions
+    - definitions-evaluated
+    - workflows-evaluated
+    - config
+    - data
+    - outputs
+    - workflow-runs
+    - secrets
+    - bundles
+    - vault-bundles
+    - report-bundles
+    - audit
+    - telemetry
+    - logs
+    - files
+  format: 3
