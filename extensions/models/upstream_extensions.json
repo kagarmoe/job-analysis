@@ -3,6 +3,7 @@
     "version": "2026.10.15.2",
     "pulledAt": "2026-10-20T18:00:29.035Z",
     "files": [
+      ".agents/skills/stagecraft",
       ".claude/skills/stagecraft",
       ".swamp/pulled-extensions/@swamp/stagecraft/files/LICENSE.txt",
       ".swamp/pulled-extensions/@swamp/stagecraft/files/README.md",
@@ -72,7 +73,8 @@
       ".swamp/pulled-extensions/@swamp/stagecraft/workflows/create.yaml",
       ".swamp/pulled-extensions/@swamp/stagecraft/workflows/fetch_issue.yaml",
       ".swamp/pulled-extensions/@swamp/stagecraft/workflows/mark_duplicate.yaml",
-      ".swamp/pulled-extensions/@swamp/stagecraft/workflows/publish.yaml"
+      ".swamp/pulled-extensions/@swamp/stagecraft/workflows/publish.yaml",
+      ".swamp/pulled-extensions/skills/stagecraft"
     ],
     "checksum": "54e19e89ccc49b6a35537e733da46da4f7bb914c17d0f5fd5068f40e1b3ef187",
     "filesChecksum": "a7c6c4504af43b3c17fb4fab8964a800568a5d77ec49d2440b6552d0bb22b7c5",
