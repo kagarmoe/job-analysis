@@ -5,3 +5,4 @@ tools:
   - claude
 gitignoreManaged: true
 upgradedAt: "2026-12-29T11:13:01.582Z"
+extensionInstallPolicy: trusted
